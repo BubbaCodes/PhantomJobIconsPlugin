@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
-    <Version>0.0.0.14</Version>
+    <Version>0.0.0.15</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <!-- Manifest fields (see https://github.com/goatcorp/DalamudPackager/blob/827d88dc/DalamudPackager/DalamudPackager.cs#L420) -->
     <Author>BubbaCodes</Author>
     <Name>Phantom Job Icons Mod</Name>
+    <IconUrl>https://raw.githubusercontent.com/BubbaCodes/PhantomJobIconsPlugin/main/icon.png</IconUrl>
     <Punchline>Shows verified Phantom Jobs above non-party nameplates.</Punchline>
     <Description>Shows a verified Phantom Job icon above each non-party nameplate in the same Occult Crescent instance.</Description>
     <Tags>occult-crescent;phantom-jobs;nameplates</Tags>

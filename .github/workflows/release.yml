@@ -51,6 +51,11 @@ jobs:
           if ($null -eq $manifest) {
             throw "Plugin manifest not found under $outputRoot"
           }
+          $pluginManifest = Get-Content $manifest.FullName -Raw | ConvertFrom-Json
+          $repository = @(Get-Content '.\repo.json' -Raw | ConvertFrom-Json)
+          if ([string]::IsNullOrWhiteSpace($pluginManifest.IconUrl) -or $pluginManifest.IconUrl -ne $repository[0].IconUrl) {
+            throw 'Packaged plugin IconUrl is missing or does not match repo.json.'
+          }
           $pluginOutput = $manifest.DirectoryName
           if (-not (Test-Path (Join-Path $pluginOutput 'PhantomJobIconsMod.dll'))) {
             throw "Plugin DLL not found beside manifest in $pluginOutput"
